@@ -1,0 +1,12 @@
+# local render work files (published videos live in gk/ and fatecheck/)
+/tts/
+/*.mp4
+/*.mp4.work/
+/*.jpg
+/*.wav
+/q.json
+/mock.json
+/segs.json
+# render scripts and Buffer notes come from the private Text Snap Studio artifact
+/gk/*.py
+/gk/*.md
