@@ -2,3 +2,4 @@
 2026-12-06 1 short-iron-condor
 2026-12-07 2 short-strangle
 2026-12-08 3 short-straddle
+2026-12-09 4 bull-call-spread
