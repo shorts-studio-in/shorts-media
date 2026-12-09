@@ -10,3 +10,6 @@
 # render scripts and Buffer notes come from the private Text Snap Studio artifact
 /gk/*.py
 /gk/*.md
+/si/*.py
+/si/*.md
+/si/ic_example.json
