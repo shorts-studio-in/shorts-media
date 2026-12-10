@@ -3,3 +3,4 @@
 2026-12-07 2 short-strangle
 2026-12-08 3 short-straddle
 2026-12-09 4 bull-call-spread
+2026-12-10 5 bear-put-spread
