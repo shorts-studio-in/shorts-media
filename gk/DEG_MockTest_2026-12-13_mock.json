@@ -1,0 +1,507 @@
+{
+ "week": "7–13 Dec",
+ "intro_say": "नमस्ते! ये है इस हफ्ते का मॉक टेस्ट। हर सवाल के लिए पाँच सेकंड। कॉपी-पेन लो, और अपना स्कोर लिखते जाओ!",
+ "outro_say": "तो आपके बीस में से कितने सही हुए? अपना स्कोर कमेंट में लिखो। रोज़ सुबह सात बजे नए सवाल के लिए चैनल को सब्सक्राइब करो!",
+ "questions": [
+  {
+   "topic": "Static GK",
+   "q": "भारत का राष्ट्रीय फल कौन-सा है?",
+   "options": [
+    "आम",
+    "केला",
+    "सेब",
+    "कटहल"
+   ],
+   "answer": 0,
+   "fact": "आम भारत का राष्ट्रीय फल है।",
+   "q_say": "भारत का राष्ट्रीय फल कौन-सा है? ए, आम। बी, केला। सी, सेब। डी, कटहल।",
+   "answer_say": "सही जवाब है ए, आम।",
+   "fact_say": "आम भारत का राष्ट्रीय फल है।",
+   "en": {
+    "q": "What is the national fruit of India?",
+    "options": [
+     "Mango",
+     "Banana",
+     "Apple",
+     "Jackfruit"
+    ],
+    "fact": "The mango is the national fruit of India."
+   }
+  },
+  {
+   "topic": "Geography",
+   "q": "क्षेत्रफल में सबसे बड़ा महाद्वीप कौन-सा है?",
+   "options": [
+    "अफ्रीका",
+    "एशिया",
+    "यूरोप",
+    "उत्तरी अमेरिका"
+   ],
+   "answer": 1,
+   "fact": "एशिया क्षेत्रफल और जनसंख्या दोनों में सबसे बड़ा महाद्वीप है।",
+   "q_say": "क्षेत्रफल में सबसे बड़ा महाद्वीप कौन-सा है? ए, अफ्रीका। बी, एशिया। सी, यूरोप। डी, उत्तरी अमेरिका।",
+   "answer_say": "सही जवाब है बी, एशिया।",
+   "fact_say": "एशिया क्षेत्रफल और जनसंख्या दोनों में सबसे बड़ा महाद्वीप है।",
+   "en": {
+    "q": "Which is the largest continent by area?",
+    "options": [
+     "Africa",
+     "Asia",
+     "Europe",
+     "North America"
+    ],
+    "fact": "Asia is the largest continent by both area and population."
+   }
+  },
+  {
+   "topic": "Polity",
+   "q": "भारत के राष्ट्रपति का कार्यकाल कितने वर्ष का होता है?",
+   "options": [
+    "4 वर्ष",
+    "6 वर्ष",
+    "5 वर्ष",
+    "7 वर्ष"
+   ],
+   "answer": 2,
+   "fact": "राष्ट्रपति का कार्यकाल 5 वर्ष का होता है (अनुच्छेद 56)।",
+   "q_say": "भारत के राष्ट्रपति का कार्यकाल कितने वर्ष का होता है? ए, चार वर्ष। बी, छह वर्ष। सी, पाँच वर्ष। डी, सात वर्ष।",
+   "answer_say": "सही जवाब है सी, पाँच वर्ष।",
+   "fact_say": "राष्ट्रपति का कार्यकाल पाँच वर्ष का होता है।",
+   "en": {
+    "q": "What is the term of office of the President of India?",
+    "options": [
+     "4 years",
+     "6 years",
+     "5 years",
+     "7 years"
+    ],
+    "fact": "The President's term of office is 5 years (Article 56)."
+   }
+  },
+  {
+   "topic": "Static GK",
+   "q": "'येन' किस देश की मुद्रा है?",
+   "options": [
+    "चीन",
+    "दक्षिण कोरिया",
+    "मलेशिया",
+    "जापान"
+   ],
+   "answer": 3,
+   "fact": "येन जापान की मुद्रा है। (चीन: युआन, दक्षिण कोरिया: वॉन, मलेशिया: रिंगित)",
+   "q_say": "येन किस देश की मुद्रा है? ए, चीन। बी, दक्षिण कोरिया। सी, मलेशिया। डी, जापान।",
+   "answer_say": "सही जवाब है डी, जापान।",
+   "fact_say": "येन जापान की मुद्रा है।",
+   "en": {
+    "q": "'Yen' is the currency of which country?",
+    "options": [
+     "China",
+     "South Korea",
+     "Malaysia",
+     "Japan"
+    ],
+    "fact": "The yen is Japan's currency. (China: yuan, South Korea: won, Malaysia: ringgit)"
+   }
+  },
+  {
+   "topic": "Science",
+   "q": "पौधों को हरा रंग देने वाला वर्णक कौन-सा है?",
+   "options": [
+    "क्लोरोफिल",
+    "कैरोटीन",
+    "ज़ैंथोफिल",
+    "एंथोसायनिन"
+   ],
+   "answer": 0,
+   "fact": "क्लोरोफिल पौधों को हरा रंग देता है और प्रकाश संश्लेषण में प्रकाश सोखता है।",
+   "q_say": "पौधों को हरा रंग देने वाला वर्णक कौन-सा है? ए, क्लोरोफिल। बी, कैरोटीन। सी, ज़ैंथोफिल। डी, एंथोसायनिन।",
+   "answer_say": "सही जवाब है ए, क्लोरोफिल।",
+   "fact_say": "क्लोरोफिल पौधों को हरा रंग देता है।",
+   "en": {
+    "q": "Which pigment gives plants their green colour?",
+    "options": [
+     "Chlorophyll",
+     "Carotene",
+     "Xanthophyll",
+     "Anthocyanin"
+    ],
+    "fact": "Chlorophyll gives plants their green colour and absorbs light for photosynthesis."
+   }
+  },
+  {
+   "topic": "Economy",
+   "q": "'बैंकों का बैंक' किसे कहा जाता है?",
+   "options": [
+    "SBI",
+    "RBI",
+    "नाबार्ड",
+    "SIDBI"
+   ],
+   "answer": 1,
+   "fact": "RBI को 'बैंकों का बैंक' कहा जाता है; यह बैंकों के खाते रखता है और ज़रूरत पड़ने पर उन्हें ऋण देता है।",
+   "q_say": "बैंकों का बैंक किसे कहा जाता है? ए, एस बी आई। बी, आर बी आई। सी, नाबार्ड। डी, सिडबी।",
+   "answer_say": "सही जवाब है बी, आर बी आई।",
+   "fact_say": "आर बी आई को बैंकों का बैंक कहा जाता है।",
+   "en": {
+    "q": "Which institution is called the 'bankers' bank'?",
+    "options": [
+     "SBI",
+     "RBI",
+     "NABARD",
+     "SIDBI"
+    ],
+    "fact": "The RBI is called the bankers' bank; it keeps banks' accounts and lends to them when needed."
+   }
+  },
+  {
+   "topic": "History",
+   "q": "पहला गोलमेज सम्मेलन (1930) कहाँ हुआ था?",
+   "options": [
+    "दिल्ली",
+    "पेरिस",
+    "लंदन",
+    "शिमला"
+   ],
+   "answer": 2,
+   "fact": "पहला गोलमेज सम्मेलन 1930 में लंदन में हुआ था।",
+   "q_say": "पहला गोलमेज सम्मेलन कहाँ हुआ था? ए, दिल्ली। बी, पेरिस। सी, लंदन। डी, शिमला।",
+   "answer_say": "सही जवाब है सी, लंदन।",
+   "fact_say": "पहला गोलमेज सम्मेलन उन्नीस सौ तीस में लंदन में हुआ था।",
+   "en": {
+    "q": "Where was the First Round Table Conference (1930) held?",
+    "options": [
+     "Delhi",
+     "Paris",
+     "London",
+     "Shimla"
+    ],
+    "fact": "The First Round Table Conference was held in London in 1930."
+   }
+  },
+  {
+   "topic": "Static GK",
+   "q": "संयुक्त राष्ट्र (UN) का मुख्यालय कहाँ है?",
+   "options": [
+    "जिनेवा",
+    "पेरिस",
+    "वियना",
+    "न्यूयॉर्क"
+   ],
+   "answer": 3,
+   "fact": "संयुक्त राष्ट्र का मुख्यालय न्यूयॉर्क (अमेरिका) में है।",
+   "q_say": "संयुक्त राष्ट्र का मुख्यालय कहाँ है? ए, जिनेवा। बी, पेरिस। सी, वियना। डी, न्यूयॉर्क।",
+   "answer_say": "सही जवाब है डी, न्यूयॉर्क।",
+   "fact_say": "संयुक्त राष्ट्र का मुख्यालय न्यूयॉर्क में है।",
+   "en": {
+    "q": "Where are the headquarters of the United Nations (UN)?",
+    "options": [
+     "Geneva",
+     "Paris",
+     "Vienna",
+     "New York"
+    ],
+    "fact": "The United Nations is headquartered in New York (USA)."
+   }
+  },
+  {
+   "topic": "Polity",
+   "q": "लोकसभा अध्यक्ष का चुनाव कौन करता है?",
+   "options": [
+    "लोकसभा के सदस्य",
+    "राष्ट्रपति",
+    "प्रधानमंत्री",
+    "दोनों सदन मिलकर"
+   ],
+   "answer": 0,
+   "fact": "लोकसभा अध्यक्ष को लोकसभा के सदस्य अपने में से चुनते हैं (अनुच्छेद 93)।",
+   "q_say": "लोकसभा अध्यक्ष का चुनाव कौन करता है? ए, लोकसभा के सदस्य। बी, राष्ट्रपति। सी, प्रधानमंत्री। डी, दोनों सदन मिलकर।",
+   "answer_say": "सही जवाब है ए, लोकसभा के सदस्य।",
+   "fact_say": "लोकसभा अध्यक्ष को लोकसभा के सदस्य अपने में से चुनते हैं।",
+   "en": {
+    "q": "Who elects the Speaker of the Lok Sabha?",
+    "options": [
+     "Members of the Lok Sabha",
+     "The President",
+     "The Prime Minister",
+     "Both Houses jointly"
+    ],
+    "fact": "The Speaker is elected by the members of the Lok Sabha from among themselves (Article 93)."
+   }
+  },
+  {
+   "topic": "Science",
+   "q": "तापमान का SI मात्रक क्या है?",
+   "options": [
+    "सेल्सियस",
+    "केल्विन",
+    "फ़ारेनहाइट",
+    "जूल"
+   ],
+   "answer": 1,
+   "fact": "तापमान का SI मात्रक केल्विन (K) है।",
+   "q_say": "तापमान का एस आई मात्रक क्या है? ए, सेल्सियस। बी, केल्विन। सी, फ़ारेनहाइट। डी, जूल।",
+   "answer_say": "सही जवाब है बी, केल्विन।",
+   "fact_say": "तापमान का एस आई मात्रक केल्विन है।",
+   "en": {
+    "q": "What is the SI unit of temperature?",
+    "options": [
+     "Celsius",
+     "Kelvin",
+     "Fahrenheit",
+     "Joule"
+    ],
+    "fact": "The SI unit of temperature is the kelvin (K)."
+   }
+  },
+  {
+   "topic": "Geography",
+   "q": "टिहरी बाँध किस नदी पर बना है?",
+   "options": [
+    "अलकनंदा",
+    "यमुना",
+    "भागीरथी",
+    "सतलुज"
+   ],
+   "answer": 2,
+   "fact": "टिहरी बाँध उत्तराखंड में भागीरथी नदी पर बना है।",
+   "q_say": "टिहरी बाँध किस नदी पर बना है? ए, अलकनंदा। बी, यमुना। सी, भागीरथी। डी, सतलुज।",
+   "answer_say": "सही जवाब है सी, भागीरथी।",
+   "fact_say": "टिहरी बाँध उत्तराखंड में भागीरथी नदी पर बना है।",
+   "en": {
+    "q": "On which river is the Tehri Dam built?",
+    "options": [
+     "Alaknanda",
+     "Yamuna",
+     "Bhagirathi",
+     "Sutlej"
+    ],
+    "fact": "The Tehri Dam is built on the Bhagirathi river in Uttarakhand."
+   }
+  },
+  {
+   "topic": "Static GK",
+   "q": "टेलीफ़ोन के आविष्कार का श्रेय किसे दिया जाता है?",
+   "options": [
+    "थॉमस एडिसन",
+    "जी. मार्कोनी",
+    "जे. एल. बेयर्ड",
+    "ग्राहम बेल"
+   ],
+   "answer": 3,
+   "fact": "टेलीफ़ोन के आविष्कार का श्रेय अलेक्ज़ेंडर ग्राहम बेल को दिया जाता है (पेटेंट 1876)।",
+   "q_say": "टेलीफ़ोन के आविष्कार का श्रेय किसे दिया जाता है? ए, थॉमस एडिसन। बी, मार्कोनी। सी, जॉन लोगी बेयर्ड। डी, ग्राहम बेल।",
+   "answer_say": "सही जवाब है डी, ग्राहम बेल।",
+   "fact_say": "टेलीफ़ोन का श्रेय अलेक्ज़ेंडर ग्राहम बेल को दिया जाता है।",
+   "en": {
+    "q": "Who is credited with inventing the telephone?",
+    "options": [
+     "Thomas Edison",
+     "G. Marconi",
+     "J. L. Baird",
+     "Graham Bell"
+    ],
+    "fact": "Alexander Graham Bell is credited with inventing the telephone (patent 1876)."
+   }
+  },
+  {
+   "topic": "History",
+   "q": "बुलंद दरवाज़ा किसने बनवाया था?",
+   "options": [
+    "अकबर",
+    "शाहजहाँ",
+    "बाबर",
+    "जहाँगीर"
+   ],
+   "answer": 0,
+   "fact": "बुलंद दरवाज़ा अकबर ने फ़तेहपुर सीकरी में गुजरात विजय की याद में बनवाया था।",
+   "q_say": "बुलंद दरवाज़ा किसने बनवाया था? ए, अकबर। बी, शाहजहाँ। सी, बाबर। डी, जहाँगीर।",
+   "answer_say": "सही जवाब है ए, अकबर।",
+   "fact_say": "बुलंद दरवाज़ा अकबर ने फ़तेहपुर सीकरी में बनवाया था।",
+   "en": {
+    "q": "Who built the Buland Darwaza?",
+    "options": [
+     "Akbar",
+     "Shah Jahan",
+     "Babur",
+     "Jahangir"
+    ],
+    "fact": "The Buland Darwaza was built by Akbar at Fatehpur Sikri to mark his conquest of Gujarat."
+   }
+  },
+  {
+   "topic": "Science",
+   "q": "सिरके में मुख्य रूप से कौन-सा अम्ल होता है?",
+   "options": [
+    "साइट्रिक अम्ल",
+    "एसीटिक अम्ल",
+    "लैक्टिक अम्ल",
+    "टार्टरिक अम्ल"
+   ],
+   "answer": 1,
+   "fact": "सिरके में मुख्य रूप से एसीटिक अम्ल (एथेनॉइक अम्ल) होता है।",
+   "q_say": "सिरके में मुख्य रूप से कौन-सा अम्ल होता है? ए, साइट्रिक अम्ल। बी, एसीटिक अम्ल। सी, लैक्टिक अम्ल। डी, टार्टरिक अम्ल।",
+   "answer_say": "सही जवाब है बी, एसीटिक अम्ल।",
+   "fact_say": "सिरके में एसीटिक अम्ल होता है।",
+   "en": {
+    "q": "Which acid is mainly present in vinegar?",
+    "options": [
+     "Citric acid",
+     "Acetic acid",
+     "Lactic acid",
+     "Tartaric acid"
+    ],
+    "fact": "Vinegar mainly contains acetic acid (ethanoic acid)."
+   }
+  },
+  {
+   "topic": "Economy",
+   "q": "दूसरी पंचवर्षीय योजना किस मॉडल पर आधारित थी?",
+   "options": [
+    "हैरॉड-डोमर मॉडल",
+    "गांधीवादी मॉडल",
+    "महालनोबिस मॉडल",
+    "बॉम्बे प्लान"
+   ],
+   "answer": 2,
+   "fact": "दूसरी पंचवर्षीय योजना (1956–61) महालनोबिस मॉडल पर आधारित थी। (पहली योजना हैरॉड-डोमर मॉडल पर थी।)",
+   "q_say": "दूसरी पंचवर्षीय योजना किस मॉडल पर आधारित थी? ए, हैरॉड डोमर मॉडल। बी, गांधीवादी मॉडल। सी, महालनोबिस मॉडल। डी, बॉम्बे प्लान।",
+   "answer_say": "सही जवाब है सी, महालनोबिस मॉडल।",
+   "fact_say": "दूसरी पंचवर्षीय योजना महालनोबिस मॉडल पर आधारित थी।",
+   "en": {
+    "q": "On which model was the Second Five-Year Plan based?",
+    "options": [
+     "Harrod-Domar model",
+     "Gandhian model",
+     "Mahalanobis model",
+     "Bombay Plan"
+    ],
+    "fact": "The Second Five-Year Plan (1956–61) was based on the Mahalanobis model. (The First Plan used the Harrod-Domar model.)"
+   }
+  },
+  {
+   "topic": "Polity",
+   "q": "वयस्क मताधिकार से चुनाव का प्रावधान किस अनुच्छेद में है?",
+   "options": [
+    "अनुच्छेद 324",
+    "अनुच्छेद 280",
+    "अनुच्छेद 312",
+    "अनुच्छेद 326"
+   ],
+   "answer": 3,
+   "fact": "अनुच्छेद 326 लोकसभा और विधानसभाओं के चुनाव वयस्क मताधिकार से कराने का प्रावधान करता है।",
+   "q_say": "वयस्क मताधिकार से चुनाव का प्रावधान किस अनुच्छेद में है? ए, अनुच्छेद तीन सौ चौबीस। बी, अनुच्छेद दो सौ अस्सी। सी, अनुच्छेद तीन सौ बारह। डी, अनुच्छेद तीन सौ छब्बीस।",
+   "answer_say": "सही जवाब है डी, अनुच्छेद तीन सौ छब्बीस।",
+   "fact_say": "अनुच्छेद तीन सौ छब्बीस वयस्क मताधिकार से चुनाव का प्रावधान करता है।",
+   "en": {
+    "q": "Which Article provides for elections on the basis of adult suffrage?",
+    "options": [
+     "Article 324",
+     "Article 280",
+     "Article 312",
+     "Article 326"
+    ],
+    "fact": "Article 326 provides that elections to the Lok Sabha and State Assemblies are held on the basis of adult suffrage."
+   }
+  },
+  {
+   "topic": "Geography",
+   "q": "पालघाट (पालक्काड) दर्रा किस राज्य में है?",
+   "options": [
+    "केरल",
+    "कर्नाटक",
+    "गोवा",
+    "महाराष्ट्र"
+   ],
+   "answer": 0,
+   "fact": "पालघाट (पालक्काड) दर्रा केरल में पश्चिमी घाट में है; यह केरल को तमिलनाडु से जोड़ता है।",
+   "q_say": "पालघाट दर्रा किस राज्य में है? ए, केरल। बी, कर्नाटक। सी, गोवा। डी, महाराष्ट्र।",
+   "answer_say": "सही जवाब है ए, केरल।",
+   "fact_say": "पालघाट दर्रा केरल में पश्चिमी घाट में है।",
+   "en": {
+    "q": "In which state is the Palghat (Palakkad) Gap?",
+    "options": [
+     "Kerala",
+     "Karnataka",
+     "Goa",
+     "Maharashtra"
+    ],
+    "fact": "The Palghat (Palakkad) Gap is in Kerala, in the Western Ghats; it links Kerala with Tamil Nadu."
+   }
+  },
+  {
+   "topic": "Economy",
+   "q": "नीति आयोग की स्थापना कब हुई?",
+   "options": [
+    "15 मार्च 1950",
+    "1 जनवरी 2015",
+    "1 अप्रैल 2015",
+    "26 जनवरी 2014"
+   ],
+   "answer": 1,
+   "fact": "नीति आयोग की स्थापना 1 जनवरी 2015 को हुई। (15 मार्च 1950 को योजना आयोग बना था।)",
+   "q_say": "नीति आयोग की स्थापना कब हुई? ए, पंद्रह मार्च उन्नीस सौ पचास। बी, एक जनवरी दो हज़ार पंद्रह। सी, एक अप्रैल दो हज़ार पंद्रह। डी, छब्बीस जनवरी दो हज़ार चौदह।",
+   "answer_say": "सही जवाब है बी, एक जनवरी दो हज़ार पंद्रह।",
+   "fact_say": "नीति आयोग की स्थापना एक जनवरी दो हज़ार पंद्रह को हुई।",
+   "en": {
+    "q": "When was NITI Aayog set up?",
+    "options": [
+     "15 March 1950",
+     "1 January 2015",
+     "1 April 2015",
+     "26 January 2014"
+    ],
+    "fact": "NITI Aayog was set up on 1 January 2015. (The Planning Commission was set up on 15 March 1950.)"
+   }
+  },
+  {
+   "topic": "History",
+   "q": "कांग्रेस के लाहौर अधिवेशन (1929) के अध्यक्ष कौन थे?",
+   "options": [
+    "मोतीलाल नेहरू",
+    "सुभाष चंद्र बोस",
+    "जवाहरलाल नेहरू",
+    "महात्मा गांधी"
+   ],
+   "answer": 2,
+   "fact": "1929 के लाहौर अधिवेशन के अध्यक्ष जवाहरलाल नेहरू थे; इसी में पूर्ण स्वराज का प्रस्ताव पारित हुआ।",
+   "q_say": "कांग्रेस के लाहौर अधिवेशन, उन्नीस सौ उनतीस, के अध्यक्ष कौन थे? ए, मोतीलाल नेहरू। बी, सुभाष चंद्र बोस। सी, जवाहरलाल नेहरू। डी, महात्मा गांधी।",
+   "answer_say": "सही जवाब है सी, जवाहरलाल नेहरू।",
+   "fact_say": "लाहौर अधिवेशन में पूर्ण स्वराज का प्रस्ताव पारित हुआ।",
+   "en": {
+    "q": "Who presided over the Lahore session (1929) of the Congress?",
+    "options": [
+     "Motilal Nehru",
+     "Subhas Chandra Bose",
+     "Jawaharlal Nehru",
+     "Mahatma Gandhi"
+    ],
+    "fact": "Jawaharlal Nehru presided over the 1929 Lahore session, which passed the Purna Swaraj resolution."
+   }
+  },
+  {
+   "topic": "Polity",
+   "q": "राष्ट्रपति को क्षमादान की शक्ति किस अनुच्छेद में दी गई है?",
+   "options": [
+    "अनुच्छेद 61",
+    "अनुच्छेद 74",
+    "अनुच्छेद 123",
+    "अनुच्छेद 72"
+   ],
+   "answer": 3,
+   "fact": "अनुच्छेद 72 राष्ट्रपति को क्षमादान की शक्ति देता है। (राज्यपाल की ऐसी शक्ति अनुच्छेद 161 में है।)",
+   "q_say": "राष्ट्रपति को क्षमादान की शक्ति किस अनुच्छेद में दी गई है? ए, अनुच्छेद इकसठ। बी, अनुच्छेद चौहत्तर। सी, अनुच्छेद एक सौ तेईस। डी, अनुच्छेद बहत्तर।",
+   "answer_say": "सही जवाब है डी, अनुच्छेद बहत्तर।",
+   "fact_say": "अनुच्छेद बहत्तर राष्ट्रपति को क्षमादान की शक्ति देता है।",
+   "en": {
+    "q": "Which Article gives the President the power to grant pardons?",
+    "options": [
+     "Article 61",
+     "Article 74",
+     "Article 123",
+     "Article 72"
+    ],
+    "fact": "Article 72 gives the President the power to grant pardons. (The Governor's similar power is in Article 161.)"
+   }
+  }
+ ]
+}
