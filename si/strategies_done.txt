@@ -7,3 +7,4 @@
 2026-12-11 6 bull-put-spread
 2026-12-12 7 bear-call-spread
 2026-12-13 8 iron-butterfly
+2026-12-14 9 long-straddle
