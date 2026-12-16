@@ -9,3 +9,4 @@
 2026-12-13 8 iron-butterfly
 2026-12-14 9 long-straddle
 2026-12-15 10 long-strangle
+2026-12-16 11 covered-call
