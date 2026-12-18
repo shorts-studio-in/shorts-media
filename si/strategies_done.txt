@@ -11,3 +11,4 @@
 2026-12-15 10 long-strangle
 2026-12-16 11 covered-call
 2026-12-17 12 protective-put
+2026-12-18 13 collar
