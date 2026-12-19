@@ -1,0 +1,507 @@
+{
+ "week": "14–20 Dec",
+ "intro_say": "नमस्ते! ये है इस हफ्ते का मॉक टेस्ट। हर सवाल के लिए पाँच सेकंड। कॉपी-पेन लो, और अपना स्कोर लिखते जाओ!",
+ "outro_say": "तो आपके बीस में से कितने सही हुए? अपना स्कोर कमेंट में लिखो। रोज़ सुबह सात बजे नए सवाल के लिए चैनल को सब्सक्राइब करो!",
+ "questions": [
+  {
+   "topic": "Static GK",
+   "q": "'विंग्स ऑफ़ फ़ायर' किसकी आत्मकथा है?",
+   "options": [
+    "APJ अब्दुल कलाम",
+    "अटल बिहारी वाजपेयी",
+    "सी. वी. रमन",
+    "होमी जे. भाभा"
+   ],
+   "answer": 0,
+   "fact": "'विंग्स ऑफ़ फ़ायर' ए. पी. जे. अब्दुल कलाम की आत्मकथा है।",
+   "en": {
+    "q": "'Wings of Fire' is whose autobiography?",
+    "options": [
+     "APJ Abdul Kalam",
+     "Atal Bihari Vajpayee",
+     "C. V. Raman",
+     "Homi J. Bhabha"
+    ],
+    "fact": "'Wings of Fire' is the autobiography of A. P. J. Abdul Kalam."
+   },
+   "q_say": "'विंग्स ऑफ़ फ़ायर' किसकी आत्मकथा है? ए, ए पी जे अब्दुल कलाम। बी, अटल बिहारी वाजपेयी। सी, सी वी रमन। डी, होमी जे भाभा।",
+   "answer_say": "सही जवाब है ए, ए पी जे अब्दुल कलाम।",
+   "fact_say": "विंग्स ऑफ़ फ़ायर, ए पी जे अब्दुल कलाम की आत्मकथा है।"
+  },
+  {
+   "topic": "Geography",
+   "q": "क्षेत्रफल के हिसाब से भारत का सबसे छोटा राज्य कौन-सा है?",
+   "options": [
+    "सिक्किम",
+    "गोवा",
+    "त्रिपुरा",
+    "मणिपुर"
+   ],
+   "answer": 1,
+   "fact": "गोवा क्षेत्रफल में भारत का सबसे छोटा राज्य है।",
+   "en": {
+    "q": "Which is the smallest state of India by area?",
+    "options": [
+     "Sikkim",
+     "Goa",
+     "Tripura",
+     "Manipur"
+    ],
+    "fact": "Goa is the smallest state of India by area."
+   },
+   "q_say": "क्षेत्रफल के हिसाब से भारत का सबसे छोटा राज्य कौन-सा है? ए, सिक्किम। बी, गोवा। सी, त्रिपुरा। डी, मणिपुर।",
+   "answer_say": "सही जवाब है बी, गोवा।",
+   "fact_say": "गोवा क्षेत्रफल में भारत का सबसे छोटा राज्य है।"
+  },
+  {
+   "topic": "Science",
+   "q": "आग बुझाने के लिए अग्निशामक में कौन-सी गैस प्रयोग होती है?",
+   "options": [
+    "ऑक्सीजन",
+    "क्लोरीन",
+    "कार्बन डाइऑक्साइड",
+    "हाइड्रोजन"
+   ],
+   "answer": 2,
+   "fact": "कार्बन डाइऑक्साइड जलती चीज़ तक ऑक्सीजन पहुँचने से रोककर आग बुझाती है।",
+   "en": {
+    "q": "Which gas is used in fire extinguishers to put out fire?",
+    "options": [
+     "Oxygen",
+     "Chlorine",
+     "Carbon dioxide",
+     "Hydrogen"
+    ],
+    "fact": "Carbon dioxide puts out fire by cutting off the oxygen supply to the burning material."
+   },
+   "q_say": "आग बुझाने के लिए अग्निशामक में कौन-सी गैस प्रयोग होती है? ए, ऑक्सीजन। बी, क्लोरीन। सी, कार्बन डाइऑक्साइड। डी, हाइड्रोजन।",
+   "answer_say": "सही जवाब है सी, कार्बन डाइऑक्साइड।",
+   "fact_say": "कार्बन डाइऑक्साइड ऑक्सीजन को रोककर आग बुझाती है।"
+  },
+  {
+   "topic": "Polity",
+   "q": "भारत के उपराष्ट्रपति का कार्यकाल कितना होता है?",
+   "options": [
+    "4 वर्ष",
+    "6 वर्ष",
+    "3 वर्ष",
+    "5 वर्ष"
+   ],
+   "answer": 3,
+   "fact": "उपराष्ट्रपति का कार्यकाल 5 वर्ष होता है (अनुच्छेद 67)।",
+   "en": {
+    "q": "What is the term of office of the Vice-President of India?",
+    "options": [
+     "4 years",
+     "6 years",
+     "3 years",
+     "5 years"
+    ],
+    "fact": "The Vice-President holds office for 5 years (Article 67)."
+   },
+   "q_say": "भारत के उपराष्ट्रपति का कार्यकाल कितना होता है? ए, चार वर्ष। बी, छह वर्ष। सी, तीन वर्ष। डी, पाँच वर्ष।",
+   "answer_say": "सही जवाब है डी, पाँच वर्ष।",
+   "fact_say": "उपराष्ट्रपति का कार्यकाल पाँच वर्ष होता है।"
+  },
+  {
+   "topic": "History",
+   "q": "महात्मा गांधी दक्षिण अफ्रीका से भारत किस वर्ष लौटे?",
+   "options": [
+    "1915",
+    "1917",
+    "1919",
+    "1913"
+   ],
+   "answer": 0,
+   "fact": "गांधी जी 9 जनवरी 1915 को दक्षिण अफ्रीका से भारत लौटे।",
+   "en": {
+    "q": "In which year did Mahatma Gandhi return to India from South Africa?",
+    "options": [
+     "1915",
+     "1917",
+     "1919",
+     "1913"
+    ],
+    "fact": "Gandhi returned to India from South Africa on 9 January 1915."
+   },
+   "q_say": "महात्मा गांधी दक्षिण अफ्रीका से भारत किस वर्ष लौटे? ए, उन्नीस सौ पंद्रह। बी, उन्नीस सौ सत्रह। सी, उन्नीस सौ उन्नीस। डी, उन्नीस सौ तेरह।",
+   "answer_say": "सही जवाब है ए, उन्नीस सौ पंद्रह।",
+   "fact_say": "गांधी जी उन्नीस सौ पंद्रह में भारत लौटे।"
+  },
+  {
+   "topic": "Economy",
+   "q": "विश्व बैंक (World Bank) का मुख्यालय कहाँ है?",
+   "options": [
+    "न्यूयॉर्क",
+    "वॉशिंगटन डी.सी.",
+    "जिनेवा",
+    "पेरिस"
+   ],
+   "answer": 1,
+   "fact": "विश्व बैंक का मुख्यालय वॉशिंगटन डी.सी. (अमेरिका) में है।",
+   "en": {
+    "q": "Where is the headquarters of the World Bank?",
+    "options": [
+     "New York",
+     "Washington, D.C.",
+     "Geneva",
+     "Paris"
+    ],
+    "fact": "The World Bank is headquartered in Washington, D.C. (USA)."
+   },
+   "q_say": "विश्व बैंक (World Bank) का मुख्यालय कहाँ है? ए, न्यूयॉर्क। बी, वॉशिंगटन डी सी। सी, जिनेवा। डी, पेरिस।",
+   "answer_say": "सही जवाब है बी, वॉशिंगटन डी सी।",
+   "fact_say": "विश्व बैंक का मुख्यालय वॉशिंगटन डी सी में है।"
+  },
+  {
+   "topic": "Static GK",
+   "q": "मोहिनीअट्टम किस राज्य का शास्त्रीय नृत्य है?",
+   "options": [
+    "तमिलनाडु",
+    "कर्नाटक",
+    "केरल",
+    "ओडिशा"
+   ],
+   "answer": 2,
+   "fact": "मोहिनीअट्टम केरल का शास्त्रीय नृत्य है।",
+   "en": {
+    "q": "Mohiniyattam is the classical dance of which state?",
+    "options": [
+     "Tamil Nadu",
+     "Karnataka",
+     "Kerala",
+     "Odisha"
+    ],
+    "fact": "Mohiniyattam is the classical dance of Kerala."
+   },
+   "q_say": "मोहिनीअट्टम किस राज्य का शास्त्रीय नृत्य है? ए, तमिलनाडु। बी, कर्नाटक। सी, केरल। डी, ओडिशा।",
+   "answer_say": "सही जवाब है सी, केरल।",
+   "fact_say": "मोहिनीअट्टम केरल का शास्त्रीय नृत्य है।"
+  },
+  {
+   "topic": "Polity",
+   "q": "संविधान सभा की प्रारूप समिति के अध्यक्ष कौन थे?",
+   "options": [
+    "राजेंद्र प्रसाद",
+    "जवाहरलाल नेहरू",
+    "बी. एन. राव",
+    "बी. आर. अंबेडकर"
+   ],
+   "answer": 3,
+   "fact": "प्रारूप समिति के अध्यक्ष डॉ. बी. आर. अंबेडकर थे। (राजेंद्र प्रसाद संविधान सभा के अध्यक्ष थे – वह अलग पद है।)",
+   "en": {
+    "q": "Who was the Chairman of the Drafting Committee of the Constituent Assembly?",
+    "options": [
+     "Rajendra Prasad",
+     "Jawaharlal Nehru",
+     "B. N. Rau",
+     "B. R. Ambedkar"
+    ],
+    "fact": "Dr B. R. Ambedkar chaired the Drafting Committee. (Rajendra Prasad was President of the Constituent Assembly – a different post.)"
+   },
+   "q_say": "संविधान सभा की प्रारूप समिति के अध्यक्ष कौन थे? ए, राजेंद्र प्रसाद। बी, जवाहरलाल नेहरू। सी, बी एन राव। डी, बी आर अंबेडकर।",
+   "answer_say": "सही जवाब है डी, बी आर अंबेडकर।",
+   "fact_say": "प्रारूप समिति के अध्यक्ष डॉक्टर बी आर अंबेडकर थे।"
+  },
+  {
+   "topic": "Science",
+   "q": "कार्य (Work) और ऊर्जा का SI मात्रक क्या है?",
+   "options": [
+    "जूल",
+    "वाट",
+    "न्यूटन",
+    "पास्कल"
+   ],
+   "answer": 0,
+   "fact": "कार्य और ऊर्जा का SI मात्रक जूल (J) है। (वाट शक्ति का मात्रक है।)",
+   "en": {
+    "q": "What is the SI unit of work and energy?",
+    "options": [
+     "Joule",
+     "Watt",
+     "Newton",
+     "Pascal"
+    ],
+    "fact": "The SI unit of work and energy is the joule (J). (The watt is the unit of power.)"
+   },
+   "q_say": "कार्य और ऊर्जा का एस आई मात्रक क्या है? ए, जूल। बी, वाट। सी, न्यूटन। डी, पास्कल।",
+   "answer_say": "सही जवाब है ए, जूल।",
+   "fact_say": "कार्य और ऊर्जा का एस आई मात्रक जूल है।"
+  },
+  {
+   "topic": "Geography",
+   "q": "कुल्लू घाटी को लाहौल-स्पीति से कौन-सा दर्रा जोड़ता है?",
+   "options": [
+    "ज़ोजी ला",
+    "रोहतांग दर्रा",
+    "नाथू ला",
+    "शिपकी ला"
+   ],
+   "answer": 1,
+   "fact": "रोहतांग दर्रा (हिमाचल प्रदेश) कुल्लू घाटी को लाहौल-स्पीति से जोड़ता है।",
+   "en": {
+    "q": "Which pass connects the Kullu valley with Lahaul and Spiti?",
+    "options": [
+     "Zoji La",
+     "Rohtang Pass",
+     "Nathu La",
+     "Shipki La"
+    ],
+    "fact": "Rohtang Pass (Himachal Pradesh) connects the Kullu valley with Lahaul and Spiti."
+   },
+   "q_say": "कुल्लू घाटी को लाहौल-स्पीति से कौन-सा दर्रा जोड़ता है? ए, ज़ोजी ला। बी, रोहतांग दर्रा। सी, नाथू ला। डी, शिपकी ला।",
+   "answer_say": "सही जवाब है बी, रोहतांग दर्रा।",
+   "fact_say": "रोहतांग दर्रा कुल्लू को लाहौल स्पीति से जोड़ता है।"
+  },
+  {
+   "topic": "Static GK",
+   "q": "राष्ट्रगान 'जन गण मन' के पूर्ण गायन में कितना समय लगता है?",
+   "options": [
+    "48 सेकंड",
+    "60 सेकंड",
+    "52 सेकंड",
+    "65 सेकंड"
+   ],
+   "answer": 2,
+   "fact": "राष्ट्रगान के पूर्ण गायन में लगभग 52 सेकंड लगते हैं (संक्षिप्त रूप लगभग 20 सेकंड)।",
+   "en": {
+    "q": "How long does the full version of the National Anthem 'Jana Gana Mana' take to sing?",
+    "options": [
+     "48 seconds",
+     "60 seconds",
+     "52 seconds",
+     "65 seconds"
+    ],
+    "fact": "The full National Anthem takes about 52 seconds (the short version about 20 seconds)."
+   },
+   "q_say": "राष्ट्रगान जन गण मन के पूर्ण गायन में कितना समय लगता है? ए, अड़तालीस सेकंड। बी, साठ सेकंड। सी, बावन सेकंड। डी, पैंसठ सेकंड।",
+   "answer_say": "सही जवाब है सी, बावन सेकंड।",
+   "fact_say": "पूरा राष्ट्रगान लगभग बावन सेकंड का है।"
+  },
+  {
+   "topic": "History",
+   "q": "'सर्वेंट्स ऑफ़ इंडिया सोसाइटी' की स्थापना किसने की?",
+   "options": [
+    "बाल गंगाधर तिलक",
+    "दादाभाई नौरोजी",
+    "फ़िरोज़शाह मेहता",
+    "गोपाल कृष्ण गोखले"
+   ],
+   "answer": 3,
+   "fact": "गोपाल कृष्ण गोखले ने 1905 में पुणे में सर्वेंट्स ऑफ़ इंडिया सोसाइटी बनाई।",
+   "en": {
+    "q": "Who founded the Servants of India Society?",
+    "options": [
+     "Bal Gangadhar Tilak",
+     "Dadabhai Naoroji",
+     "Pherozeshah Mehta",
+     "Gopal Krishna Gokhale"
+    ],
+    "fact": "Gopal Krishna Gokhale founded the Servants of India Society in Pune in 1905."
+   },
+   "q_say": "सर्वेंट्स ऑफ़ इंडिया सोसाइटी की स्थापना किसने की? ए, बाल गंगाधर तिलक। बी, दादाभाई नौरोजी। सी, फ़िरोज़शाह मेहता। डी, गोपाल कृष्ण गोखले।",
+   "answer_say": "सही जवाब है डी, गोपाल कृष्ण गोखले।",
+   "fact_say": "गोपाल कृष्ण गोखले ने उन्नीस सौ पाँच में यह सोसाइटी बनाई।"
+  },
+  {
+   "topic": "Polity",
+   "q": "संविधान का कौन-सा अनुच्छेद संसद का गठन (राष्ट्रपति + दो सदन) बताता है?",
+   "options": [
+    "अनुच्छेद 79",
+    "अनुच्छेद 72",
+    "अनुच्छेद 80",
+    "अनुच्छेद 81"
+   ],
+   "answer": 0,
+   "fact": "अनुच्छेद 79: संसद = राष्ट्रपति + राज्यसभा + लोकसभा। (अनुच्छेद 80 और 81 दोनों सदनों की संरचना बताते हैं।)",
+   "en": {
+    "q": "Which Article of the Constitution constitutes Parliament (President + two Houses)?",
+    "options": [
+     "Article 79",
+     "Article 72",
+     "Article 80",
+     "Article 81"
+    ],
+    "fact": "Article 79: Parliament = President + Rajya Sabha + Lok Sabha. (Articles 80 and 81 give the composition of the two Houses.)"
+   },
+   "q_say": "संविधान का कौन-सा अनुच्छेद संसद का गठन बताता है, यानी राष्ट्रपति और दो सदन? ए, अनुच्छेद उन्यासी। बी, अनुच्छेद बहत्तर। सी, अनुच्छेद अस्सी। डी, अनुच्छेद इक्यासी।",
+   "answer_say": "सही जवाब है ए, अनुच्छेद उन्यासी।",
+   "fact_say": "अनुच्छेद उन्यासी के अनुसार संसद में राष्ट्रपति, राज्यसभा और लोकसभा आते हैं।"
+  },
+  {
+   "topic": "Science",
+   "q": "कौन-सा रक्त समूह 'सर्वग्राही' (Universal Recipient) कहलाता है?",
+   "options": [
+    "O−",
+    "AB+",
+    "A+",
+    "B−"
+   ],
+   "answer": 1,
+   "fact": "AB+ रक्त समूह सर्वग्राही है। (O− सर्वदाता है – वह अलग है।)",
+   "en": {
+    "q": "Which blood group is called the 'Universal Recipient'?",
+    "options": [
+     "O−",
+     "AB+",
+     "A+",
+     "B−"
+    ],
+    "fact": "AB+ is the universal recipient blood group. (O− is the universal donor – a different group.)"
+   },
+   "q_say": "कौन-सा रक्त समूह सर्वग्राही कहलाता है? ए, ओ नेगेटिव। बी, ए बी पॉज़िटिव। सी, ए पॉज़िटिव। डी, बी नेगेटिव।",
+   "answer_say": "सही जवाब है बी, ए बी पॉज़िटिव।",
+   "fact_say": "ए बी पॉज़िटिव रक्त समूह सर्वग्राही कहलाता है।"
+  },
+  {
+   "topic": "Static GK",
+   "q": "यूनेस्को (UNESCO) का मुख्यालय कहाँ है?",
+   "options": [
+    "जिनेवा",
+    "न्यूयॉर्क",
+    "पेरिस",
+    "रोम"
+   ],
+   "answer": 2,
+   "fact": "यूनेस्को का मुख्यालय पेरिस (फ़्रांस) में है।",
+   "en": {
+    "q": "Where is the headquarters of UNESCO?",
+    "options": [
+     "Geneva",
+     "New York",
+     "Paris",
+     "Rome"
+    ],
+    "fact": "UNESCO is headquartered in Paris (France)."
+   },
+   "q_say": "यूनेस्को का मुख्यालय कहाँ है? ए, जिनेवा। बी, न्यूयॉर्क। सी, पेरिस। डी, रोम।",
+   "answer_say": "सही जवाब है सी, पेरिस।",
+   "fact_say": "यूनेस्को का मुख्यालय पेरिस में है।"
+  },
+  {
+   "topic": "History",
+   "q": "दिल्ली सल्तनत में लोदी वंश का संस्थापक कौन था?",
+   "options": [
+    "सिकंदर लोदी",
+    "इब्राहिम लोदी",
+    "दौलत खाँ लोदी",
+    "बहलोल लोदी"
+   ],
+   "answer": 3,
+   "fact": "बहलोल लोदी ने 1451 में लोदी वंश की स्थापना की। (इब्राहिम लोदी अंतिम सुल्तान था।)",
+   "en": {
+    "q": "Who founded the Lodi dynasty of the Delhi Sultanate?",
+    "options": [
+     "Sikandar Lodi",
+     "Ibrahim Lodi",
+     "Daulat Khan Lodi",
+     "Bahlul Lodi"
+    ],
+    "fact": "Bahlul Lodi founded the Lodi dynasty in 1451. (Ibrahim Lodi was its last Sultan.)"
+   },
+   "q_say": "दिल्ली सल्तनत में लोदी वंश का संस्थापक कौन था? ए, सिकंदर लोदी। बी, इब्राहिम लोदी। सी, दौलत खाँ लोदी। डी, बहलोल लोदी।",
+   "answer_say": "सही जवाब है डी, बहलोल लोदी।",
+   "fact_say": "बहलोल लोदी ने चौदह सौ इक्यावन में लोदी वंश की स्थापना की।"
+  },
+  {
+   "topic": "Geography",
+   "q": "अंडमान को निकोबार द्वीप समूह से कौन-सा चैनल अलग करता है?",
+   "options": [
+    "10° चैनल",
+    "8° चैनल",
+    "9° चैनल",
+    "पाक जलडमरूमध्य"
+   ],
+   "answer": 0,
+   "fact": "10 डिग्री चैनल अंडमान को निकोबार से अलग करता है। (8° और 9° चैनल लक्षद्वीप–मालदीव क्षेत्र में हैं।)",
+   "en": {
+    "q": "Which channel separates the Andaman Islands from the Nicobar Islands?",
+    "options": [
+     "Ten Degree Channel",
+     "Eight Degree Channel",
+     "Nine Degree Channel",
+     "Palk Strait"
+    ],
+    "fact": "The Ten Degree Channel separates the Andamans from the Nicobars. (The 8° and 9° Channels are in the Lakshadweep–Maldives area.)"
+   },
+   "q_say": "अंडमान को निकोबार द्वीप समूह से कौन-सा चैनल अलग करता है? ए, दस डिग्री चैनल। बी, आठ डिग्री चैनल। सी, नौ डिग्री चैनल। डी, पाक जलडमरूमध्य।",
+   "answer_say": "सही जवाब है ए, दस डिग्री चैनल।",
+   "fact_say": "दस डिग्री चैनल अंडमान को निकोबार से अलग करता है।"
+  },
+  {
+   "topic": "Polity",
+   "q": "राज्य के नीति निदेशक तत्व किस देश के संविधान से लिए गए?",
+   "options": [
+    "अमेरिका",
+    "आयरलैंड",
+    "कनाडा",
+    "ऑस्ट्रेलिया"
+   ],
+   "answer": 1,
+   "fact": "नीति निदेशक तत्व आयरलैंड के संविधान से लिए गए (भाग 4)।",
+   "en": {
+    "q": "The Directive Principles of State Policy were borrowed from which country's constitution?",
+    "options": [
+     "USA",
+     "Ireland",
+     "Canada",
+     "Australia"
+    ],
+    "fact": "The Directive Principles were taken from the Irish constitution (Part IV)."
+   },
+   "q_say": "राज्य के नीति निदेशक तत्व किस देश के संविधान से लिए गए? ए, अमेरिका। बी, आयरलैंड। सी, कनाडा। डी, ऑस्ट्रेलिया।",
+   "answer_say": "सही जवाब है बी, आयरलैंड।",
+   "fact_say": "नीति निदेशक तत्व आयरलैंड के संविधान से लिए गए।"
+  },
+  {
+   "topic": "Economy",
+   "q": "भारत में 6 और बैंकों का दूसरा राष्ट्रीयकरण किस वर्ष हुआ?",
+   "options": [
+    "1975",
+    "1978",
+    "1980",
+    "1985"
+   ],
+   "answer": 2,
+   "fact": "1980 में 6 और बैंकों का राष्ट्रीयकरण हुआ। (पहला बड़ा राष्ट्रीयकरण 1969 में 14 बैंकों का था।)",
+   "en": {
+    "q": "In which year were 6 more banks nationalised in India (the second round)?",
+    "options": [
+     "1975",
+     "1978",
+     "1980",
+     "1985"
+    ],
+    "fact": "6 more banks were nationalised in 1980. (The first major round, of 14 banks, was in 1969.)"
+   },
+   "q_say": "भारत में छह और बैंकों का दूसरा राष्ट्रीयकरण किस वर्ष हुआ? ए, उन्नीस सौ पचहत्तर। बी, उन्नीस सौ अठहत्तर। सी, उन्नीस सौ अस्सी। डी, उन्नीस सौ पचासी।",
+   "answer_say": "सही जवाब है सी, उन्नीस सौ अस्सी।",
+   "fact_say": "उन्नीस सौ अस्सी में छह और बैंकों का राष्ट्रीयकरण हुआ।"
+  },
+  {
+   "topic": "Economy",
+   "q": "भारतीय रिज़र्व बैंक (RBI) के पहले गवर्नर कौन थे?",
+   "options": [
+    "सी. डी. देशमुख",
+    "जेम्स टेलर",
+    "बी. रामा राव",
+    "ओसबोर्न स्मिथ"
+   ],
+   "answer": 3,
+   "fact": "सर ओसबोर्न स्मिथ RBI के पहले गवर्नर (1935–37) थे। (सी. डी. देशमुख पहले भारतीय गवर्नर थे।)",
+   "en": {
+    "q": "Who was the first Governor of the Reserve Bank of India (RBI)?",
+    "options": [
+     "C. D. Deshmukh",
+     "James Taylor",
+     "B. Rama Rau",
+     "Osborne Smith"
+    ],
+    "fact": "Sir Osborne Smith was the first Governor of the RBI (1935–37). (C. D. Deshmukh was the first Indian Governor.)"
+   },
+   "q_say": "भारतीय रिज़र्व बैंक के पहले गवर्नर कौन थे? ए, सी डी देशमुख। बी, जेम्स टेलर। सी, बी रामा राव। डी, ओसबोर्न स्मिथ।",
+   "answer_say": "सही जवाब है डी, ओसबोर्न स्मिथ।",
+   "fact_say": "सर ओसबोर्न स्मिथ आर बी आई के पहले गवर्नर थे।"
+  }
+ ]
+}
