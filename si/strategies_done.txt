@@ -13,3 +13,4 @@
 2026-12-17 12 protective-put
 2026-12-18 13 collar
 2026-12-19 14 calendar-spread
+2026-12-20 15 diagonal-spread
