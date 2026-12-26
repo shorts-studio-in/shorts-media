@@ -1,0 +1,507 @@
+{
+ "week": "21–27 Dec",
+ "intro_say": "नमस्ते! ये है इस हफ्ते का मॉक टेस्ट। हर सवाल के लिए पाँच सेकंड। कॉपी-पेन लो, और अपना स्कोर लिखते जाओ!",
+ "outro_say": "टेस्ट खत्म! बीस में से आपके कितने सही हुए? अपना स्कोर कमेंट में लिखो, और ऐसे ही मॉक टेस्ट के लिए चैनल को सब्सक्राइब करो!",
+ "questions": [
+  {
+   "topic": "Static GK",
+   "q": "'डेविस कप' किस खेल से जुड़ा है?",
+   "options": [
+    "क्रिकेट",
+    "टेनिस",
+    "हॉकी",
+    "फुटबॉल"
+   ],
+   "answer": 1,
+   "fact": "डेविस कप टेनिस की पुरुष अंतरराष्ट्रीय टीम प्रतियोगिता है (शुरुआत 1900)।",
+   "en": {
+    "q": "The 'Davis Cup' is associated with which sport?",
+    "options": [
+     "Cricket",
+     "Tennis",
+     "Hockey",
+     "Football"
+    ],
+    "fact": "The Davis Cup is the international men's team competition in tennis (started in 1900)."
+   },
+   "q_say": "डेविस कप किस खेल से जुड़ा है? ए, क्रिकेट। बी, टेनिस। सी, हॉकी। डी, फुटबॉल।",
+   "answer_say": "सही जवाब है बी, टेनिस।",
+   "fact_say": "डेविस कप टेनिस की पुरुष टीम प्रतियोगिता है।"
+  },
+  {
+   "topic": "Geography",
+   "q": "लक्षद्वीप द्वीप-समूह किस सागर में स्थित है?",
+   "options": [
+    "बंगाल की खाड़ी",
+    "अंडमान सागर",
+    "लाल सागर",
+    "अरब सागर"
+   ],
+   "answer": 3,
+   "fact": "लक्षद्वीप अरब सागर में, केरल तट के पश्चिम में स्थित भारत का केंद्र शासित प्रदेश है।",
+   "en": {
+    "q": "In which sea are the Lakshadweep islands located?",
+    "options": [
+     "Bay of Bengal",
+     "Andaman Sea",
+     "Red Sea",
+     "Arabian Sea"
+    ],
+    "fact": "Lakshadweep, a Union Territory of India, lies in the Arabian Sea, west of the Kerala coast."
+   },
+   "q_say": "लक्षद्वीप द्वीप-समूह किस सागर में स्थित है? ए, बंगाल की खाड़ी। बी, अंडमान सागर। सी, लाल सागर। डी, अरब सागर।",
+   "answer_say": "सही जवाब है डी, अरब सागर।",
+   "fact_say": "लक्षद्वीप अरब सागर में, केरल के पश्चिम में है।"
+  },
+  {
+   "topic": "Science",
+   "q": "सबसे कठोर प्राकृतिक पदार्थ कौन-सा है?",
+   "options": [
+    "हीरा",
+    "लोहा",
+    "ग्रेफाइट",
+    "क्वार्ट्ज"
+   ],
+   "answer": 0,
+   "fact": "हीरा सबसे कठोर प्राकृतिक पदार्थ है (मोह्स पैमाने पर 10)। (ग्रेफाइट भी कार्बन है पर बहुत नरम है।)",
+   "en": {
+    "q": "Which is the hardest natural substance?",
+    "options": [
+     "Diamond",
+     "Iron",
+     "Graphite",
+     "Quartz"
+    ],
+    "fact": "Diamond is the hardest natural substance (10 on the Mohs scale). (Graphite is also carbon but very soft.)"
+   },
+   "q_say": "सबसे कठोर प्राकृतिक पदार्थ कौन-सा है? ए, हीरा। बी, लोहा। सी, ग्रेफाइट। डी, क्वार्ट्ज।",
+   "answer_say": "सही जवाब है ए, हीरा।",
+   "fact_say": "हीरा सबसे कठोर प्राकृतिक पदार्थ है, मोह्स पैमाने पर दस।"
+  },
+  {
+   "topic": "Polity",
+   "q": "मूल संविधान (1950) में कितने अनुच्छेद थे?",
+   "options": [
+    "448",
+    "370",
+    "395",
+    "356"
+   ],
+   "answer": 2,
+   "fact": "मूल संविधान में 395 अनुच्छेद, 22 भाग और 8 अनुसूचियाँ थीं।",
+   "en": {
+    "q": "How many Articles did the original Constitution (1950) have?",
+    "options": [
+     "448",
+     "370",
+     "395",
+     "356"
+    ],
+    "fact": "The original Constitution had 395 Articles, 22 Parts and 8 Schedules."
+   },
+   "q_say": "मूल संविधान में कितने अनुच्छेद थे? ए, चार सौ अड़तालीस। बी, तीन सौ सत्तर। सी, तीन सौ पचानवे। डी, तीन सौ छप्पन।",
+   "answer_say": "सही जवाब है सी, तीन सौ पचानवे।",
+   "fact_say": "मूल संविधान में तीन सौ पचानवे अनुच्छेद, बाईस भाग और आठ अनुसूचियाँ थीं।"
+  },
+  {
+   "topic": "History",
+   "q": "साँची का महान स्तूप मूल रूप से किसने बनवाया?",
+   "options": [
+    "अशोक",
+    "चंद्रगुप्त मौर्य",
+    "कनिष्क",
+    "हर्षवर्धन"
+   ],
+   "answer": 0,
+   "fact": "साँची (मध्य प्रदेश) का महान स्तूप मूल रूप से सम्राट अशोक ने तीसरी सदी ईसा पूर्व में बनवाया था।",
+   "en": {
+    "q": "Who originally built the Great Stupa at Sanchi?",
+    "options": [
+     "Ashoka",
+     "Chandragupta Maurya",
+     "Kanishka",
+     "Harshavardhana"
+    ],
+    "fact": "The Great Stupa at Sanchi (Madhya Pradesh) was originally built by Emperor Ashoka in the 3rd century BCE."
+   },
+   "q_say": "साँची का महान स्तूप मूल रूप से किसने बनवाया? ए, अशोक। बी, चंद्रगुप्त मौर्य। सी, कनिष्क। डी, हर्षवर्धन।",
+   "answer_say": "सही जवाब है ए, अशोक।",
+   "fact_say": "साँची का महान स्तूप सम्राट अशोक ने बनवाया था।"
+  },
+  {
+   "topic": "Economy",
+   "q": "विश्व व्यापार संगठन (WTO) का मुख्यालय कहाँ है?",
+   "options": [
+    "न्यूयॉर्क",
+    "वॉशिंगटन डी.सी.",
+    "जिनेवा",
+    "पेरिस"
+   ],
+   "answer": 2,
+   "fact": "WTO का मुख्यालय जिनेवा (स्विट्ज़रलैंड) में है; इसकी स्थापना 1 जनवरी 1995 को हुई।",
+   "en": {
+    "q": "Where is the headquarters of the World Trade Organization (WTO)?",
+    "options": [
+     "New York",
+     "Washington, D.C.",
+     "Geneva",
+     "Paris"
+    ],
+    "fact": "The WTO is headquartered in Geneva (Switzerland); it was set up on 1 January 1995."
+   },
+   "q_say": "विश्व व्यापार संगठन (WTO) का मुख्यालय कहाँ है? ए, न्यूयॉर्क। बी, वॉशिंगटन डी सी। सी, जिनेवा। डी, पेरिस।",
+   "answer_say": "सही जवाब है सी, जिनेवा।",
+   "fact_say": "डब्ल्यू टी ओ का मुख्यालय जिनेवा, स्विट्ज़रलैंड में है।"
+  },
+  {
+   "topic": "Static GK",
+   "q": "उपन्यास 'ट्रेन टू पाकिस्तान' किसने लिखा?",
+   "options": [
+    "आर. के. नारायण",
+    "खुशवंत सिंह",
+    "मुल्कराज आनंद",
+    "अमिताव घोष"
+   ],
+   "answer": 1,
+   "fact": "'ट्रेन टू पाकिस्तान' (1956) खुशवंत सिंह का विभाजन पर आधारित उपन्यास है।",
+   "en": {
+    "q": "Who wrote the novel 'Train to Pakistan'?",
+    "options": [
+     "R. K. Narayan",
+     "Khushwant Singh",
+     "Mulk Raj Anand",
+     "Amitav Ghosh"
+    ],
+    "fact": "'Train to Pakistan' (1956) is Khushwant Singh's novel about the Partition."
+   },
+   "q_say": "उपन्यास ट्रेन टू पाकिस्तान किसने लिखा? ए, आर के नारायण। बी, खुशवंत सिंह। सी, मुल्कराज आनंद। डी, अमिताव घोष।",
+   "answer_say": "सही जवाब है बी, खुशवंत सिंह।",
+   "fact_say": "ट्रेन टू पाकिस्तान खुशवंत सिंह का उपन्यास है।"
+  },
+  {
+   "topic": "Geography",
+   "q": "नंदा देवी चोटी किस राज्य में है?",
+   "options": [
+    "हिमाचल प्रदेश",
+    "सिक्किम",
+    "जम्मू-कश्मीर",
+    "उत्तराखंड"
+   ],
+   "answer": 3,
+   "fact": "नंदा देवी (7,816 मी.) उत्तराखंड के चमोली ज़िले में है; यह पूरी तरह भारत में स्थित सबसे ऊँची चोटी है (कंचनजंगा के बाद भारत की दूसरी सबसे ऊँची)।",
+   "en": {
+    "q": "In which state is the Nanda Devi peak?",
+    "options": [
+     "Himachal Pradesh",
+     "Sikkim",
+     "Jammu & Kashmir",
+     "Uttarakhand"
+    ],
+    "fact": "Nanda Devi (7,816 m) is in Chamoli district, Uttarakhand; it is the highest peak lying entirely within India (second-highest in India after Kangchenjunga)."
+   },
+   "q_say": "नंदा देवी चोटी किस राज्य में है? ए, हिमाचल प्रदेश। बी, सिक्किम। सी, जम्मू कश्मीर। डी, उत्तराखंड।",
+   "answer_say": "सही जवाब है डी, उत्तराखंड।",
+   "fact_say": "नंदा देवी चोटी उत्तराखंड के चमोली ज़िले में है।"
+  },
+  {
+   "topic": "Science",
+   "q": "डेंगू किस मच्छर के काटने से फैलता है?",
+   "options": [
+    "एनोफिलीज़",
+    "क्यूलेक्स",
+    "एडीज़",
+    "मैनसोनिया"
+   ],
+   "answer": 2,
+   "fact": "डेंगू वायरस मुख्य रूप से मादा एडीज़ (Aedes aegypti) मच्छर से फैलता है। (मलेरिया एनोफिलीज़ से फैलता है।)",
+   "en": {
+    "q": "Dengue is spread by the bite of which mosquito?",
+    "options": [
+     "Anopheles",
+     "Culex",
+     "Aedes",
+     "Mansonia"
+    ],
+    "fact": "The dengue virus is spread mainly by the female Aedes (Aedes aegypti) mosquito. (Malaria is spread by Anopheles.)"
+   },
+   "q_say": "डेंगू किस मच्छर के काटने से फैलता है? ए, एनोफिलीज़। बी, क्यूलेक्स। सी, एडीज़। डी, मैनसोनिया।",
+   "answer_say": "सही जवाब है सी, एडीज़।",
+   "fact_say": "डेंगू मादा एडीज़ मच्छर से फैलता है।"
+  },
+  {
+   "topic": "Polity",
+   "q": "भारत के राष्ट्रपति अपना त्यागपत्र किसे सौंपते हैं?",
+   "options": [
+    "उपराष्ट्रपति",
+    "प्रधानमंत्री",
+    "मुख्य न्यायाधीश",
+    "लोकसभा अध्यक्ष"
+   ],
+   "answer": 0,
+   "fact": "अनुच्छेद 56 के अनुसार राष्ट्रपति अपना त्यागपत्र उपराष्ट्रपति को लिखकर देते हैं।",
+   "en": {
+    "q": "To whom does the President of India submit their resignation?",
+    "options": [
+     "Vice-President",
+     "Prime Minister",
+     "Chief Justice",
+     "Speaker of Lok Sabha"
+    ],
+    "fact": "Under Article 56, the President resigns by writing addressed to the Vice-President."
+   },
+   "q_say": "भारत के राष्ट्रपति अपना त्यागपत्र किसे सौंपते हैं? ए, उपराष्ट्रपति। बी, प्रधानमंत्री। सी, मुख्य न्यायाधीश। डी, लोकसभा अध्यक्ष।",
+   "answer_say": "सही जवाब है ए, उपराष्ट्रपति।",
+   "fact_say": "अनुच्छेद छप्पन के अनुसार राष्ट्रपति अपना त्यागपत्र उपराष्ट्रपति को देते हैं।"
+  },
+  {
+   "topic": "History",
+   "q": "दिल्ली सल्तनत के 'गुलाम वंश' का संस्थापक कौन था?",
+   "options": [
+    "इल्तुतमिश",
+    "बलबन",
+    "रज़िया सुल्तान",
+    "कुतुबुद्दीन ऐबक"
+   ],
+   "answer": 3,
+   "fact": "कुतुबुद्दीन ऐबक ने 1206 में गुलाम (मामलुक) वंश की स्थापना की। (इल्तुतमिश उसके बाद का सुल्तान था।)",
+   "en": {
+    "q": "Who founded the 'Slave dynasty' of the Delhi Sultanate?",
+    "options": [
+     "Iltutmish",
+     "Balban",
+     "Razia Sultan",
+     "Qutb-ud-din Aibak"
+    ],
+    "fact": "Qutb-ud-din Aibak founded the Slave (Mamluk) dynasty in 1206. (Iltutmish was a later Sultan.)"
+   },
+   "q_say": "दिल्ली सल्तनत के गुलाम वंश का संस्थापक कौन था? ए, इल्तुतमिश। बी, बलबन। सी, रज़िया सुल्तान। डी, कुतुबुद्दीन ऐबक।",
+   "answer_say": "सही जवाब है डी, कुतुबुद्दीन ऐबक।",
+   "fact_say": "कुतुबुद्दीन ऐबक ने बारह सौ छह में गुलाम वंश की स्थापना की।"
+  },
+  {
+   "topic": "Economy",
+   "q": "RBI जिस दर पर बैंकों को अल्पकालिक कर्ज़ देता है, उसे क्या कहते हैं?",
+   "options": [
+    "रिवर्स रेपो रेट",
+    "रेपो रेट",
+    "CRR",
+    "SLR"
+   ],
+   "answer": 1,
+   "fact": "रेपो रेट वह दर है जिस पर RBI बैंकों को सरकारी प्रतिभूतियों के बदले अल्पकालिक कर्ज़ देता है। (रिवर्स रेपो में RBI बैंकों से पैसा लेता है।)",
+   "en": {
+    "q": "What is the rate at which the RBI gives short-term loans to banks called?",
+    "options": [
+     "Reverse repo rate",
+     "Repo rate",
+     "CRR",
+     "SLR"
+    ],
+    "fact": "The repo rate is the rate at which the RBI lends short-term to banks against government securities. (In a reverse repo, the RBI borrows from banks.)"
+   },
+   "q_say": "आर बी आई जिस दर पर बैंकों को अल्पकालिक कर्ज़ देता है, उसे क्या कहते हैं? ए, रिवर्स रेपो रेट। बी, रेपो रेट। सी, सी आर आर। डी, एस एल आर।",
+   "answer_say": "सही जवाब है बी, रेपो रेट।",
+   "fact_say": "रेपो रेट वह दर है जिस पर आर बी आई बैंकों को अल्पकालिक कर्ज़ देता है।"
+  },
+  {
+   "topic": "Static GK",
+   "q": "मुंबई का 'गेटवे ऑफ़ इंडिया' किसके भारत आगमन की याद में बना?",
+   "options": [
+    "किंग जॉर्ज पंचम",
+    "महारानी विक्टोरिया",
+    "लॉर्ड माउंटबेटन",
+    "किंग एडवर्ड सप्तम"
+   ],
+   "answer": 0,
+   "fact": "गेटवे ऑफ़ इंडिया किंग जॉर्ज पंचम और क्वीन मैरी के 1911 के भारत आगमन की याद में बना; यह 1924 में पूरा हुआ।",
+   "en": {
+    "q": "Mumbai's 'Gateway of India' commemorates whose arrival in India?",
+    "options": [
+     "King George V",
+     "Queen Victoria",
+     "Lord Mountbatten",
+     "King Edward VII"
+    ],
+    "fact": "The Gateway of India commemorates the 1911 arrival of King George V and Queen Mary; it was completed in 1924."
+   },
+   "q_say": "मुंबई का गेटवे ऑफ़ इंडिया किसके भारत आगमन की याद में बना? ए, किंग जॉर्ज पंचम। बी, महारानी विक्टोरिया। सी, लॉर्ड माउंटबेटन। डी, किंग एडवर्ड सप्तम।",
+   "answer_say": "सही जवाब है ए, किंग जॉर्ज पंचम।",
+   "fact_say": "गेटवे ऑफ़ इंडिया किंग जॉर्ज पंचम और क्वीन मैरी के उन्नीस सौ ग्यारह के आगमन की याद में बना।"
+  },
+  {
+   "topic": "Geography",
+   "q": "'मैकमोहन रेखा' किन दो देशों के बीच की सीमा रेखा है?",
+   "options": [
+    "भारत–पाकिस्तान",
+    "भारत–अफ़ग़ानिस्तान",
+    "भारत–चीन",
+    "भारत–नेपाल"
+   ],
+   "answer": 2,
+   "fact": "मैकमोहन रेखा भारत और चीन (तिब्बत) के बीच की रेखा है, जो 1914 के शिमला सम्मेलन में खींची गई। (भारत–पाकिस्तान की रेखा रेडक्लिफ रेखा है।)",
+   "en": {
+    "q": "The 'McMahon Line' is the boundary line between which two countries?",
+    "options": [
+     "India–Pakistan",
+     "India–Afghanistan",
+     "India–China",
+     "India–Nepal"
+    ],
+    "fact": "The McMahon Line is the line between India and China (Tibet), drawn at the 1914 Simla Conference. (The India–Pakistan line is the Radcliffe Line.)"
+   },
+   "q_say": "मैकमोहन रेखा किन दो देशों के बीच की सीमा रेखा है? ए, भारत और पाकिस्तान। बी, भारत और अफ़ग़ानिस्तान। सी, भारत और चीन। डी, भारत और नेपाल।",
+   "answer_say": "सही जवाब है सी, भारत और चीन।",
+   "fact_say": "मैकमोहन रेखा भारत और चीन के बीच की रेखा है, उन्नीस सौ चौदह के शिमला सम्मेलन में खींची गई।"
+  },
+  {
+   "topic": "Polity",
+   "q": "'हेबियस कॉर्पस' रिट का शाब्दिक अर्थ क्या है?",
+   "options": [
+    "हम आदेश देते हैं",
+    "किस अधिकार से",
+    "प्रमाणित करो",
+    "शरीर प्रस्तुत करो"
+   ],
+   "answer": 3,
+   "fact": "हेबियस कॉर्पस (बंदी प्रत्यक्षीकरण) का अर्थ है 'शरीर प्रस्तुत करो'। (बाकी विकल्प परमादेश, अधिकार-पृच्छा और उत्प्रेषण के अर्थ हैं।)",
+   "en": {
+    "q": "What is the literal meaning of the writ of 'Habeas Corpus'?",
+    "options": [
+     "We command",
+     "By what authority",
+     "To be certified",
+     "To have the body"
+    ],
+    "fact": "Habeas Corpus means 'to have the body'. (The other options are the meanings of Mandamus, Quo Warranto and Certiorari.)"
+   },
+   "q_say": "हेबियस कॉर्पस रिट का शाब्दिक अर्थ क्या है? ए, हम आदेश देते हैं। बी, किस अधिकार से। सी, प्रमाणित करो। डी, शरीर प्रस्तुत करो।",
+   "answer_say": "सही जवाब है डी, शरीर प्रस्तुत करो।",
+   "fact_say": "हेबियस कॉर्पस यानी बंदी प्रत्यक्षीकरण का अर्थ है, शरीर प्रस्तुत करो।"
+  },
+  {
+   "topic": "Science",
+   "q": "स्वस्थ मनुष्य के रक्त का pH लगभग कितना होता है?",
+   "options": [
+    "6.4",
+    "7.4",
+    "7.0",
+    "8.4"
+   ],
+   "answer": 1,
+   "fact": "मानव रक्त का pH लगभग 7.4 (7.35–7.45) होता है, यानी हल्का क्षारीय।",
+   "en": {
+    "q": "What is the approximate pH of the blood of a healthy human?",
+    "options": [
+     "6.4",
+     "7.4",
+     "7.0",
+     "8.4"
+    ],
+    "fact": "Human blood has a pH of about 7.4 (7.35–7.45), i.e. slightly alkaline."
+   },
+   "q_say": "स्वस्थ मनुष्य के रक्त का पी एच लगभग कितना होता है? ए, छह दशमलव चार। बी, सात दशमलव चार। सी, सात। डी, आठ दशमलव चार।",
+   "answer_say": "सही जवाब है बी, सात दशमलव चार।",
+   "fact_say": "मानव रक्त का पी एच लगभग सात दशमलव चार होता है, यानी हल्का क्षारीय।"
+  },
+  {
+   "topic": "Static GK",
+   "q": "भारत का राष्ट्रीय पंचांग (कैलेंडर) किस संवत पर आधारित है?",
+   "options": [
+    "विक्रम संवत",
+    "गुप्त संवत",
+    "शक संवत",
+    "कलि संवत"
+   ],
+   "answer": 2,
+   "fact": "भारत का राष्ट्रीय पंचांग शक संवत पर आधारित है; इसे 22 मार्च 1957 से अपनाया गया।",
+   "en": {
+    "q": "India's national calendar is based on which era?",
+    "options": [
+     "Vikram Samvat",
+     "Gupta era",
+     "Saka era",
+     "Kali era"
+    ],
+    "fact": "India's national calendar is based on the Saka era; it was adopted from 22 March 1957."
+   },
+   "q_say": "भारत का राष्ट्रीय पंचांग (कैलेंडर) किस संवत पर आधारित है? ए, विक्रम संवत। बी, गुप्त संवत। सी, शक संवत। डी, कलि संवत।",
+   "answer_say": "सही जवाब है सी, शक संवत।",
+   "fact_say": "भारत का राष्ट्रीय पंचांग शक संवत पर आधारित है।"
+  },
+  {
+   "topic": "History",
+   "q": "अशोक के अभिलेखों की ब्राह्मी लिपि को 1837 में किसने पढ़ा?",
+   "options": [
+    "जेम्स प्रिंसेप",
+    "अलेक्ज़ेंडर कनिंघम",
+    "विलियम जोन्स",
+    "जॉन मार्शल"
+   ],
+   "answer": 0,
+   "fact": "जेम्स प्रिंसेप ने 1837 में ब्राह्मी लिपि पढ़कर अशोक के अभिलेखों को समझा।",
+   "en": {
+    "q": "Who deciphered the Brahmi script of Ashoka's inscriptions in 1837?",
+    "options": [
+     "James Prinsep",
+     "Alexander Cunningham",
+     "William Jones",
+     "John Marshall"
+    ],
+    "fact": "James Prinsep deciphered the Brahmi script in 1837, making Ashoka's inscriptions readable."
+   },
+   "q_say": "अशोक के अभिलेखों की ब्राह्मी लिपि को अठारह सौ सैंतीस में किसने पढ़ा? ए, जेम्स प्रिंसेप। बी, अलेक्ज़ेंडर कनिंघम। सी, विलियम जोन्स। डी, जॉन मार्शल।",
+   "answer_say": "सही जवाब है ए, जेम्स प्रिंसेप।",
+   "fact_say": "जेम्स प्रिंसेप ने अठारह सौ सैंतीस में ब्राह्मी लिपि पढ़ी।"
+  },
+  {
+   "topic": "Economy",
+   "q": "एशियाई विकास बैंक (ADB) का मुख्यालय कहाँ है?",
+   "options": [
+    "बैंकॉक",
+    "टोक्यो",
+    "सिंगापुर",
+    "मनीला"
+   ],
+   "answer": 3,
+   "fact": "एशियाई विकास बैंक (ADB) का मुख्यालय मनीला (फिलीपींस) में है; इसकी स्थापना 1966 में हुई।",
+   "en": {
+    "q": "Where is the headquarters of the Asian Development Bank (ADB)?",
+    "options": [
+     "Bangkok",
+     "Tokyo",
+     "Singapore",
+     "Manila"
+    ],
+    "fact": "The Asian Development Bank (ADB) is headquartered in Manila (Philippines); it was set up in 1966."
+   },
+   "q_say": "एशियाई विकास बैंक (ADB) का मुख्यालय कहाँ है? ए, बैंकॉक। बी, टोक्यो। सी, सिंगापुर। डी, मनीला।",
+   "answer_say": "सही जवाब है डी, मनीला।",
+   "fact_say": "एशियाई विकास बैंक का मुख्यालय मनीला, फिलीपींस में है।"
+  },
+  {
+   "topic": "Polity",
+   "q": "संविधान सभा ने राष्ट्रीय ध्वज (तिरंगा) को कब अपनाया?",
+   "options": [
+    "15 अगस्त 1947",
+    "22 जुलाई 1947",
+    "26 नवंबर 1949",
+    "26 जनवरी 1950"
+   ],
+   "answer": 1,
+   "fact": "संविधान सभा ने 22 जुलाई 1947 को तिरंगे को राष्ट्रीय ध्वज के रूप में अपनाया।",
+   "en": {
+    "q": "When did the Constituent Assembly adopt the National Flag (Tiranga)?",
+    "options": [
+     "15 August 1947",
+     "22 July 1947",
+     "26 November 1949",
+     "26 January 1950"
+    ],
+    "fact": "The Constituent Assembly adopted the Tiranga as the National Flag on 22 July 1947."
+   },
+   "q_say": "संविधान सभा ने राष्ट्रीय ध्वज (तिरंगा) को कब अपनाया? ए, पंद्रह अगस्त उन्नीस सौ सैंतालीस। बी, बाईस जुलाई उन्नीस सौ सैंतालीस। सी, छब्बीस नवंबर उन्नीस सौ उनचास। डी, छब्बीस जनवरी उन्नीस सौ पचास।",
+   "answer_say": "सही जवाब है बी, बाईस जुलाई उन्नीस सौ सैंतालीस।",
+   "fact_say": "संविधान सभा ने बाईस जुलाई उन्नीस सौ सैंतालीस को तिरंगा अपनाया।"
+  }
+ ]
+}
