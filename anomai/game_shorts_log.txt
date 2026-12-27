@@ -4,3 +4,10 @@
 2026-12-25 homehisaab | Doodhwale ka hisaab ek tap mein | moment: add 2 L milk, maid present, newspaper payment, December bill summary
 2026-12-26 rail-raiders | Train se bach ke dikhao! | moment: head-on loco dodge, train-roof riding, police bike takedown
 2026-12-27 firefly-night | Neend nahi aati? Ye try karo | moment: Firefly Jars Level 3 solved in 14 moves, fireflies rise
+2026-12-28 freeze-run | Amber pe bhaago, red pe FREEZE! | moment: Level 8 Night Stadium win, ran through amber, last-instant freezes on red, finish with 2 bots caught
+2026-12-29 merge-dhaba | 28 customers in 20 seconds? Done! | moment: Level 6 Rush Hour, 28 customers served in a row, combo x28, reached Level 7
+2026-12-30 sixer-star | 18 chahiye, 3 ball bache… phir? | moment: Level 20 World Champions final, 18 off last 3 balls, sixes 134/109/120 m, World Champions screen
+2026-12-31 homehisaab | Saal khatam, saare bill ready! | moment: 31 Dec cook absent, extra water cans + milk for party, December bills for 6 services, driver paid → All paid
+2027-01-01 rail-raiders | Naye saal ki pehli race: 7th se 1st! | moment: Race mode Coastal Road, 7th to 1st with kick KOs, nitro, Police down, You won results
+2027-01-02 firefly-night | Orion yaad hai? Ab khud draw karo! | moment: Constellations mode, Orion drawn from memory, one wrong line, Orion complete +16 stars
+2027-01-03 freeze-run | Endless Level 19 – ek galti, game over | moment: Endless mode Level 19 Neon City, fake amber, last-instant freezes, 4 bots caught, finish 7 s left
