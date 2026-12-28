@@ -21,3 +21,4 @@
 2026-12-25 20 long-call-butterfly
 2026-12-26 21 synthetic-futures
 2026-12-27 22 iron-condor-adjustments-deep-dive
+2026-12-28 23 strangle-adjustments
