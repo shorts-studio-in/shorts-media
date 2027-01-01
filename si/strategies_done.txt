@@ -25,3 +25,4 @@
 2026-12-29 24 straddle-adjustments
 2026-12-30 25 hedging-futures-with-options
 2026-12-31 26 delta-for-strategies
+2027-01-01 27 theta-time-decay
